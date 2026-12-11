@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRETOKEN — what a launch would be worth, and how to farm it</title>
+<meta name="description" content="Every protocol in a sealed DefiLlama snapshot that records no token, valued with multiples measured from the tokens that already trade, each with a priced farm plan and an exit rule.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<!--
+  PRETOKEN. Three claims, each checkable on this page:
+  1. The multiple is measured, not asserted. The snapshot carries live tokens
+     with both TVL and market cap; peerTable() in the model reads mcap/TVL by
+     category, shrinks thin categories toward the global median, and the
+     Method view prints every peer set. A flat "TVL x 0.25" cannot tell a risk
+     curator stewarding other people's vaults from a perps exchange.
+  2. Value and likelihood are separate numbers. Implied value answers "what
+     if it launches"; the 0-100 signal answers "does it look like it will".
+     Blending them hides both, so the board sorts by either.
+  3. Every plan has a way out. Step 1 verifies the protocol still records no
+     token, step 7 is an exit rule decided before depositing. No airdrop is
+     promised anywhere on this page, because none can be.
+  Static and offline: data.js is written beside this page by main.ts, there is
+  no fetch, no font, no tracker. Deep links work: ?slug=veda, ?tier=early,
+  ?cat=Lending, ?view=method.
+-->
+<a class="skip" href="#app">Skip to the board</a>
+<div id="app" aria-busy="true"><p class="boot">Reading the sealed snapshot…</p></div>
+<noscript><p class="boot">PRETOKEN needs JavaScript: the board, the filters and the valuation bridge are rendered locally from data.js, with no network.</p></noscript>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
